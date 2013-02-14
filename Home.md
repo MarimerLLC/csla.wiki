@@ -8,6 +8,7 @@ You can learn how to get started using the resources listed here:
 * [[Getting started]]
 
 CSLA .NET has been around since the start of the .NET Framework itself, and there are many resources available at the following locations:
+* [CSLA .NET home page](http://www.cslanet.com)
 * [Frequently asked questions](http://www.lhotka.net/cslanet/faq/)
 * [Discussion forum](http://forums.lhotka.net/forums/5.aspx/)
 * [Archive download page](http://www.lhotka.net/cslanet/download.aspx)
