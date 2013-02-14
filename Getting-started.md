@@ -2,7 +2,9 @@
 
 The best way to start with CSLA .NET is to
 
-* Read [What is CSLA .NET?](http://www.lhotka.net/cslanet/Info.aspx)
+
+
+* Read the [What is CSLA .NET?](http://www.lhotka.net/cslanet/Info.aspx) page
 * Get the code from http://marimerllc.github.com/csla or an installer at http://www.cslanet.com/Download.html.
 * For CSLA 4
  * Read the [Using CSLA 4 ebook series](http://store.lhotka.net/Default.aspx?tabid=1560&ProductID=22)
