@@ -7,9 +7,8 @@ The primary documentation for the CSLA .NET framework is through the _Using CSLA
 You can learn how to get started using the resources listed here:
 * [[Getting started]]
 
-CSLA .NET has been around since the start of the .NET Framework itself, and there are many archive resources available at the following locations:
-* [CSLA .NET home page](http://www.lhotka.net/cslanet)
+CSLA .NET has been around since the start of the .NET Framework itself, and there are many resources available at the following locations:
+* [Frequently asked questions](http://www.lhotka.net/cslanet/faq/)
+* [Discussion forum](http://forums.lhotka.net/forums/5.aspx/)
 * [Archive download page](http://www.lhotka.net/cslanet/download.aspx)
-* [Old forums](http://forums.lhotka.net/forums/5.aspx/)
-* [Old source repository](http://www.lhotka.net/cslanet/Repository.aspx)
-* [Other online resources](http://www.lhotka.net/cslanet/faq/Online%20resources.ashx)
+* [Old svn source repository](http://www.lhotka.net/cslanet/Repository.aspx)
