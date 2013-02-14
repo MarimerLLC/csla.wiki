@@ -5,7 +5,7 @@ The best way to start with CSLA .NET is to
 
 
 * Read [[What is CSLA .NET?]]
-* Get the framework binaries from [NuGet](http://nuget.org?q=csla) or download an installer from the [download page]( http://www.cslanet.com/Download.html).
+* Get the framework binaries from [NuGet](http://nuget.org/packages?q=csla) or download an installer from the [download page]( http://www.cslanet.com/Download.html).
 * For CSLA 4
  * Read the [Using CSLA 4 ebook series](http://store.lhotka.net/Default.aspx?tabid=1560&ProductID=22)
  * This [CSLA 4 release post](http://www.lhotka.net/weblog/CSLA4Release.aspx) provides an overview of the CSLA 3.8 to 4 changes
