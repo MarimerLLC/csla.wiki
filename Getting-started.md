@@ -15,7 +15,7 @@ The best way to start with CSLA .NET is to
  * Read the Expert 2008 Business Objects book (at least chapters 1-5 and 17-21)
  * Watch the [Core 3.8 video series](http://store.lhotka.net/Default.aspx?tabid=1560&ProductID=20)
  * If you are using Silverlight watch the CSLA .NET for Silverlight video series
-* Participate in the [CSLA forum](http://forums.lhotka.net)
+* Participate in the [CSLA forum](http://forums.lhotka.net/forums/5.aspx)
 
 More information about the books and videos is on the [Books and Videos](http://www.lhotka.net/cslanet/faq/Books%20and%20Videos.ashx) page.
 
