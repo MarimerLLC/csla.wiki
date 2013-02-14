@@ -1,6 +1,7 @@
 ![](https://raw.github.com/MarimerLLC/csla/master/Support/Logos/csla%20win8_mid.png)
 
 [[What is CSLA .NET?]]
+
 [CSLA .NET home page](http://www.cslanet.com)
 
 The primary documentation for the CSLA .NET framework is through the _Using CSLA 4_ ebook series:
