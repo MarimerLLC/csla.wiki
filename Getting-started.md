@@ -1,6 +1,7 @@
 ![](https://raw.github.com/MarimerLLC/csla/master/Support/Logos/csla%20win8_mid.png)
 
 The best way to start with CSLA .NET is to
+
 * Read [What is CSLA .NET?](http://www.lhotka.net/cslanet/Info.aspx)
 * Get the code from http://marimerllc.github.com/csla or an installer at http://www.cslanet.com/Download.html.
 * For CSLA 4
