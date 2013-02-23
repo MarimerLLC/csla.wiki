@@ -20,6 +20,8 @@ You can learn how to get started using the resources listed here:
 
 External links
 --------------
-* [Archive download page](http://www.lhotka.net/cslanet/download.aspx)
-* [Old svn source repository](http://www.lhotka.net/cslanet/Repository.aspx)
+* [Rockford Lhotka home page](http://www.lhotka.net)
+* [Rockford Lhotka blog](http://www.lhotka.net/weblog/)
+* [CSLA .NET archive download page](http://www.lhotka.net/cslanet/download.aspx)
+* [Old svn source repository](http://www.lhotka.net/cslanet/Repository.aspx) (version 4.5.11 and older)
 * [Wikipedia page](http://en.wikipedia.org/wiki/CSLA_.NET)
