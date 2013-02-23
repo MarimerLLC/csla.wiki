@@ -13,7 +13,7 @@ CSLA 4
 
 CSLA .NET 3.8
 -------------
- * Read the Expert 2008 Business Objects book (at least chapters 1-5 and 17-21)
+ * Read the [Expert 2008 Business Objects](http://www.amazon.com/Expert-C-2008-Business-Objects/dp/1430210192) book (at least chapters 1-5 and 17-21)
  * Watch the [Core 3.8 video series](http://store.lhotka.net/Default.aspx?tabid=1560&ProductID=20)
 
 Other resources
