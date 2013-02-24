@@ -1,3 +1,5 @@
+**Note: This page is a work in progress!**
+
 The following are instructions for setting up an environment for CSLA .NET development:
 
 There are a set of environmental things you’ll need to take care of first. 
