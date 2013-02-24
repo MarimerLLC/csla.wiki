@@ -17,6 +17,7 @@ You can learn how to get started using the resources listed here:
 * [[Getting started]]
 * [Frequently asked questions](http://www.lhotka.net/cslanet/faq/)
 * [Discussion forum](http://forums.lhotka.net/forums/5.aspx/)
+* [[Contribute]] to CSLA .NET
 
 External links
 --------------
