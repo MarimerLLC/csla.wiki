@@ -25,6 +25,7 @@ Online
 * [ohloh.net](https://www.ohloh.net/p/cslanet)
 * [Facebook](https://www.facebook.com/CslaNet)
 * [Google+](https://plus.google.com/b/116485374625067394614)
+* [StackOverflow](http://stackoverflow.com/questions/tagged/csla)
 
 External links
 --------------
