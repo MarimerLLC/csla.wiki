@@ -20,13 +20,6 @@ You can learn how to get started using the resources listed here:
 * [Discussion forum](http://forums.lhotka.net/forums/5.aspx/)
 * [Contribute to CSLA .NET](https://github.com/MarimerLLC/csla/blob/master/CONTRIBUTING.md)
 
-Online
-------
-* [ohloh.net](https://www.ohloh.net/p/cslanet)
-* [Facebook](https://www.facebook.com/CslaNet)
-* [Google+](https://plus.google.com/b/116485374625067394614)
-* [StackOverflow](http://stackoverflow.com/tags/csla/info)
-
 External links
 --------------
 * [Rockford Lhotka home page](http://www.lhotka.net)
@@ -34,3 +27,7 @@ External links
 * [CSLA .NET archive download page](http://www.lhotka.net/cslanet/download.aspx)
 * [Old svn source repository](http://www.lhotka.net/cslanet/Repository.aspx) (version 4.5.11 and older)
 * [Wikipedia page](http://en.wikipedia.org/wiki/CSLA_.NET)
+* [ohloh.net](https://www.ohloh.net/p/cslanet)
+* [Facebook](https://www.facebook.com/CslaNet)
+* [Google+](https://plus.google.com/b/116485374625067394614)
+* [StackOverflow](http://stackoverflow.com/tags/csla/info)
