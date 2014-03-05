@@ -4,6 +4,7 @@ Basic information
 -----------------
 * [[What is CSLA .NET?]]
 * [CSLA .NET home page](http://www.cslanet.com)
+* [[Testimonials and Usage]]
 
 Documentation
 -------------
