@@ -1,5 +1,13 @@
-CSLA .NET is a software development framework that helps you build a powerful, maintainable business logic layer for Windows, Web, service-oriented and workflow applications. 
+CSLA .NET is a software development framework that helps you build a powerful, maintainable business logic layer for many types of application, including: 
 
+* Windows/.NET (client, server, and Azure)
+* ASP.NET
+* WinRT (Windows 8, Windows Phone 8.1)
+* Silverlight (including Windows Phone 7 and 8)
+* Android
+* iOS
+* OS X
+* Linux
  
 
 There are many frameworks in the world. Most of them focus on the common issues of getting data into and out of the database or creating a flexible UI. What is typically missing is a focus on managing or implementing business logic. This puzzles me, because business logic is the centerpiece of a business application.
