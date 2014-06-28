@@ -3,7 +3,7 @@
 Basics
 ------
 * Read [[What is CSLA .NET?]]
-* Get the framework binaries from [NuGet](http://nuget.org/packages?q=csla) or use an installer from the [download page]( http://www.cslanet.com/Download.html).
+* Get the framework binaries from [NuGet](http://nuget.org/packages?q=csla) or use an installer from the [releases page]( https://github.com/MarimerLLC/csla/releases).
 
 CSLA 4
 ------
