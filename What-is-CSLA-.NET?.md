@@ -34,4 +34,4 @@ Finally, CSLA .NET provides a clearly defined location in your architecture wher
 
  
 
-CSLA .NET is the result of over 15 years worth of research and development. The .NET implementation of CSLA was started in 1999, and development continues today. CSLA 4 version 4.5 supports .NET 4, .NET 4.5, WinRT (Windows 8 Store apps), and Silverlight 5. CSLA 4 version 4.3 supports .NET 4, Silverlight 4 and 5, Windows Phone 7, OS X, Linux, and Android.
+CSLA .NET is the result of over 15 years worth of research and development. The .NET implementation of CSLA was started in 1999, and development continues today. This makes CSLA .NET one of the longest running open source projects for .NET.
