@@ -20,7 +20,13 @@ You can learn how to get started using the resources listed here:
 * [[Getting started]]
 * [Frequently asked questions](http://www.lhotka.net/cslanet/faq/)
 * [Discussion forum](http://forums.lhotka.net/forums/5.aspx/)
+
+Contributing
+------------
+CSLA .NET is an open source project and we do accept contributions. Information for contributors and developers can be found here:
+
 * [Contribute to CSLA .NET](https://github.com/MarimerLLC/csla/blob/master/CONTRIBUTING.md)
+* [[Developer information]]
 
 External links
 --------------
