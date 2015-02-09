@@ -1,3 +1,15 @@
+Prerequisites
+-------------
+You must have:
+
+1. PC
+ 1. Visual Studio 2013 with the latest updates
+ 1. Xamarin
+ 1. Sandcastle installed
+ 1. WixToolkit installed
+1. Mac
+ 1. Xamarin build server
+
 NuGet release
 -------------
 1. Pull the latest code from MarimerLLC/csla
