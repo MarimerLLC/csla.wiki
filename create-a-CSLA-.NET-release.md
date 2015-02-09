@@ -41,7 +41,7 @@ Release with installer
  1. Run the `cslarelease.bat` script
 1. Open the wixsetup.sln
  1. Build the solution in release mode
- 1. Rename `bin\release\setup.msi` to `csla-4.5.700.msi` (use real version number)
+ 1. Rename `bin\release\wixsetup.msi` to `csla-4.5.700.msi` (use real version number)
 
 Finalize Release
 ----------------
