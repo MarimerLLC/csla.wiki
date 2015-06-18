@@ -2,6 +2,7 @@ CSLA .NET is a software development framework that helps you build a powerful, m
 
 * Windows/.NET (client, server, and Azure)
 * ASP.NET
+* Universal Windows Platform (UWP for Windows 10)
 * WinRT (Windows 8, Windows Phone 8.1)
 * Silverlight (including Windows Phone 7 and 8)
 * Android
