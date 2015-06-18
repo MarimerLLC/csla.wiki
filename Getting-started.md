@@ -18,6 +18,6 @@ CSLA .NET 3.8
 
 Other resources
 ---------------
-* [CSLA forum](http://forums.lhotka.net/forums/5.aspx)
+* [CSLA forum](https://github.com/marimerllc/cslaforum)
 * [Books and Videos](http://www.lhotka.net/cslanet/faq/Books%20and%20Videos.ashx)
 * [Online resources](http://www.lhotka.net/cslanet/faq/Online%20resources.ashx)
