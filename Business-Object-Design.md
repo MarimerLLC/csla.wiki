@@ -12,7 +12,7 @@ It is often the case that a tree is best represented as a set of read-only objec
 
 You can then have a set of Command objects that are used to perform operations on the read-only objects. The Command object can change the server-side data (in the database) and if that succeeds it can alter the client-side object graph (or at least coordinate the updates to the object graph - I'm not advocating breaking encapsulation).
 
-[MovingItemsBetweenLists|read more...]
+[read more...](MovingItemsBetweenLists)
 
 ##Moving items from one editable list to another
 [This thread](http://forums.lhotka.net/forums/t/9214.aspx) has information on how to move a child object from one editable list (BLB) to another editable list.
@@ -20,7 +20,7 @@ You can then have a set of Command objects that are used to perform operations o
 ##Creating a Name/Value list object from an enum
 You can load an NVLB object from an enum.
 
-[CreateNVLBFromEnum|read more...]
+[read more...](CreateNVLBFromEnum)
 
 ##How is an empty date different from a null date?
 There are rules for null values. Anything compared to null is null. 
@@ -51,7 +51,7 @@ To some degree, yes. You can't necessarily obfuscate CSLA .NET itself, but you c
 [This thread](http://forums.lhotka.net/forums/thread/34512.aspx) has some information.
 
 ##Can I use external rules engines with CSLA .NET business objects?
-[http://forums.lhotka.net/forums/thread/35887.aspx|This thread] has some information.
+[This thread](http://forums.lhotka.net/forums/thread/35887.aspx) has some information.
 
 Please note that in CSLA 4 and higher you'll be using a more powerful and flexible business rule system. The [CSLA 4 rule system](http://www.lhotka.net/weblog/CSLA4BusinessRulesSubsystem.aspx) makes it much easier to invoke external rules engines and to interpret their results back into your business object. This doesn't mean you can always use external rules engines, because they often do have different expectations about application architecture, but the CSLA 4 rules system makes this a much more approachable problem.
 
@@ -66,7 +66,7 @@ Please note that in CSLA 4 and higher it is recommended that you make your Prope
 NOTE: It appears that the _forceInit trick just doesn't work in .NET 4 and SL4, because in Release mode the compiler is smart enough to optimize the field away completely. The only real solution is to make the PropertyInfo<T> fields public.
 
 ##What is the PrivateField relationship type used for?
-[http://forums.lhotka.net/forums/t/9005.aspx|This thread] has an explanation.
+[This thread](http://forums.lhotka.net/forums/t/9005.aspx) has an explanation.
 
 ##How do I get DynamicRootList(DRL) or EditableRootListBase (ERLB) to do X, Y or Z?
 ERLB exists to address one very specific set of requirements: a list of root objects, bound to a datagrid, where changes to a row (object) are committed as soon as the user leaves that row. [This forum post](http://forums.lhotka.net/forums/p/9150/43465.aspx#43465) provides more information.
@@ -75,7 +75,7 @@ ERLB exists to address one very specific set of requirements: a list of root obj
 [This post](http://forums.lhotka.net/forums/p/9368/44408.aspx#44408) has good information.
 
 ##How do I implement a Unit of Work object?
-[This post](http://forums.lhotka.net/forums/p/8535/40584.aspx#40584) has an example. You can also see an example and get more information from the [Using CSLA 4 ebook series](http://store.lhotka.net), and the [Core 3.8 video series](http://store.lhotka.net/0.
+[This post](http://forums.lhotka.net/forums/p/8535/40584.aspx#40584) has an example. You can also see an example and get more information from the [Using CSLA 4 ebook series](http://store.lhotka.net), and the [Core 3.8 video series](http://store.lhotka.net/).
 
 [This post](http://forums.lhotka.net/forums/p/10293/48257.aspx#48257) has more information.
 
