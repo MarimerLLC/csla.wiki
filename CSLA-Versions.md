@@ -1,43 +1,44 @@
 ## Primary Versions
-[imageright||{UP}csla win8_compact_s.png]CSLA 4 version 4.5 supports .NET 4, .NET 4.5, WinRT (Windows 8 Store apps), Windows Phone 8, and Silverlight 5.
+CSLA 4 version 4.5 supports .NET 4, .NET 4.5, WinRT (Windows 8 Store apps), Windows Phone 8, and Silverlight 5.
 
 CSLA 4 version 4.3 supports .NET 4, Silverlight 4 and 5, Windows Phone 7 (WP7), mono, and mono for Android.
 
 Older versions of CSLA .NET provide support for older versions of Microsoft .NET and Silverlight.
 
-[http://www.cslanet.com/Download.html|Download CSLA .NET] - all versions are available.
+[Download CSLA .NET](http://www.cslanet.com/Download.html) - all versions are available.
 
 ## Upgrading
 Some posts with information about upgrading:
 
-* [http://forums.lhotka.net/forums/t/11624.aspx|From 4 to 4.5]
-* [http://forums.lhotka.net/forums/p/10688/49917.aspx#49917|From 3.8 to 4]
-* [http://forums.lhotka.net/forums/t/9225.aspx|Moving from version 3.8 to 4]
-* [http://forums.lhotka.net/forums/p/9893/46391.aspx#46391|Using multiple versions of CSLA in one app]
+* [From 4 to 4.5](http://forums.lhotka.net/forums/t/11624.aspx)
+* [From 3.8 to 4](http://forums.lhotka.net/forums/p/10688/49917.aspx#49917)
+* [from version 3.8 to 4](http://forums.lhotka.net/forums/t/9225.aspx|Moving)
+* [Using multiple versions of CSLA in one app](http://forums.lhotka.net/forums/p/9893/46391.aspx#46391)
 
 And some more:
 
-* [http://forums.lhotka.net/forums/p/10810/50414.aspx#50414|http://forums.lhotka.net/forums/p/10810/50414.aspx#50414]
-* [http://forums.lhotka.net/forums/p/11408/52956.aspx#52956|http://forums.lhotka.net/forums/p/11408/52956.aspx#52956]
-* [http://forums.lhotka.net/forums/p/4083/19986.aspx#19986|http://forums.lhotka.net/forums/p/4083/19986.aspx#19986]
+* http://forums.lhotka.net/forums/p/10810/50414.aspx#50414|http://forums.lhotka.net/forums/p/10810/50414.aspx#50414
+* http://forums.lhotka.net/forums/p/11408/52956.aspx#52956|http://forums.lhotka.net/forums/p/11408/52956.aspx#52956
+
+* http://forums.lhotka.net/forums/p/4083/19986.aspx#19986|http://forums.lhotka.net/forums/p/4083/19986.aspx#19986
 
 
 ## Non-Microsoft Platforms
 CSLA 4 version 4.3 provides support for mono (Linux, OS X, etc.) and Mono for Android (Android).
 
 ## Future Roadmap
-The roadmap is [http://www.lhotka.net/cslanet/roadmap.aspx|available here].
+The roadmap is [available here](http://www.lhotka.net/cslanet/roadmap.aspx).
 
 ## Alternate Versions
 CSLA .NET is also available in two other versions.
 
 '''CSLA .NET N2'''{BR}
-[http://www.lhotka.net/cslanet/n2.aspx|CSLA .NET N2] is a version of CSLA .NET 3.7+ that has been made to build on NET 2.0. This is a contribution by Jonny Bekkum. 
+[CSLA .NET N2](http://www.lhotka.net/cslanet/n2.aspx) is a version of CSLA .NET 3.7+ that has been made to build on NET 2.0. This is a contribution by Jonny Bekkum. 
 
 CSLA .NET N2 is almost completely feature-compatible with CSLA .NET for Windows, and is a good way for people still using .NET 2.0 to leverage many of the new features in recent versions of CSLA .NET for Windows.
 
 '''CSLA .NET VB'''{BR}
-[http://www.lhotka.net/cslanet/vb.aspx|CSLA .NET VB] is a version of CSLA .NET for Windows maintained in the VB language. This is a community effort led by Sean Rhone.
+[CSLA .NET VB](http://www.lhotka.net/cslanet/vb.aspx) is a version of CSLA .NET for Windows maintained in the VB language. This is a community effort led by Sean Rhone.
 
 CSLA .NET VB is almost completely feature-compatible with CSLA .NET for Windows, and is a great reference implementation VB developers can use to get a deeper understanding of the framework implementation details. 
 
