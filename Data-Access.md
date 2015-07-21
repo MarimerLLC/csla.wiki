@@ -18,7 +18,7 @@ Variations on this include:
 
 The reason this happens is that you are not calling Save() properly. You **must** replace your original reference with the result of Save(). For example:
 
-**_cust = _cust.Save();**
+```_cust = _cust.Save();```
 
 
 ##I'm using Transactional.TransactionScope and getting DTC errors. What is wrong?
