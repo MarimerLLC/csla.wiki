@@ -18,8 +18,7 @@ Resources
 ---------
 You can learn how to get started using the resources listed here:
 * [[Getting started]]
-* [Frequently asked questions](http://www.lhotka.net/cslanet/faq/)
-* [Discussion forum](http://forums.lhotka.net/forums/5.aspx/)
+* [Discussion forum](https://github.com/MarimerLLC/cslaforum)
 
 Contributing
 ------------
@@ -35,6 +34,7 @@ External links
 * [CSLA .NET archive download page](http://www.lhotka.net/cslanet/download.aspx)
 * [Old svn source repository](http://www.lhotka.net/cslanet/Repository.aspx) (version 4.5.11 and older)
 * [Old CSLA .NET home page](http://www.lhotka.net/Area.aspx?id=4)
+* [Old FAQ](http://www.lhotka.net/cslanet/faq/)
 * [Wikipedia page](http://en.wikipedia.org/wiki/CSLA_.NET)
 * [ohloh.net](https://www.ohloh.net/p/cslanet)
 * [Facebook](https://www.facebook.com/CslaNet)
