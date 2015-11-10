@@ -10,11 +10,12 @@ The following are instructions for setting up an environment for CSLA .NET devel
 ## Dev environment setup
 
 You will need to set up your development workstation with the following
-* Visual Studio 2012
+* Visual Studio 2015
   * Important: You need to set your global tab size to 2, and choose the option to replace tabs with spaces (no tabs allowed!)
   * Make sure Visual Studio is running the latest updates from Microsoft, CSLA .NET is almost always at or ahead of any current release of Visual Studio tooling
-  * Silverlight 5 SDK and tools
   * WP8 SDK and tools
+  * Windows 10 UWP SDK and tools
+  * Xamarin (to work with the iOS and Android projects)
 * Git client tooling of your choice
   * Git for Windows
   * TortoiseGit
