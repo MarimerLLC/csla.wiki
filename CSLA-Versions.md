@@ -1,4 +1,11 @@
 ## Primary Versions
+CSLA 4 version 4.6 supports 
+* .NET 4/4.5/4.6
+* UWP
+* Xamarin (iOS, Android, UWP)
+* WinRT (Windows 8/8.1/Phone)
+* PCL Profile111
+
 CSLA 4 version 4.5 supports .NET 4, .NET 4.5, WinRT (Windows 8 Store apps), Windows Phone 8, and Silverlight 5.
 
 CSLA 4 version 4.3 supports .NET 4, Silverlight 4 and 5, Windows Phone 7 (WP7), mono, and mono for Android.
