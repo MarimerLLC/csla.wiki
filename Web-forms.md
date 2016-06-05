@@ -1,4 +1,6 @@
 ##CSLA 4 ApplicationContext in ASP.NET host
+When referencing CSLA .NET in your web projects make sure to use the NuGet package for the ASP.NET environment you will be using. This means the `CSLA-ASP.NET` package for Web Forms, or the appropriately versioned MVC package if you are using MVC. The MVC packages bring in `Csla.Web.dll` automatically to provide basic ASP.NET support.
+
 The ApplicationContext object must be managed differently in ASP.NET than other environments. In CSLA 4, Csla.dll doesn't (can't) reference System.Web.dll, so correct management of ApplicationContext for ASP.NET is in Csla.Web.dll. **All ASP.NET hosted code must reference Csla.Web.dll** to function correctly in CSLA 4. [More info...](http://forums.lhotka.net/forums/t/9583.aspx)
 
 ##Using a web host to run a CSLA .NET app
