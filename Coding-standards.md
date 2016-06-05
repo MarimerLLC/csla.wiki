@@ -39,8 +39,10 @@ As far as coding standards – follow the code style you see in CSLA .NET. Here 
   * Use ClassName
   * Use PropertyName and MethodName
   * Use parameterName for parameters
-* Only check in code if it builds for.NET, Silverlight, and Windows Phone – csla.silverlight.test.sln and csla.wp.test.sln are good tests to ensure a successful build
-* When you do a Commit make sure to follow the proper format for the commit description
+* When you do a Commit make sure to follow the proper format for the commit description (see below)
+* When you create a Pull Request it will trigger a continuous integration build via Appveyor. If that build fails, correct any issues and Push changes to your branch - that will automatically trigger a new CI build
+ * Make sure to include the issue number in your PR description
+ * If your PR closes one or more issues, use the "Closes #123" or "Fixes #123" phrase in your PR description, as when the PR is accepted this will auto-close your issue(s)
 
 ````
 #99999 Detailed description of your change here
