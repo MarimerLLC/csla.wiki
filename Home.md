@@ -3,7 +3,7 @@
 Basic information
 -----------------
 * [[What is CSLA .NET?]]
-* [CSLA .NET overview whitepaper](http://magenic.com/Resources/WhitePapers/OverviewofCSLA)
+* [CSLA .NET overview whitepaper](https://magenic.com/media/1843/magenic-white-paper-overview-of-csla.pdf)
 * [CSLA .NET home page](http://www.cslanet.com)
 * [[Testimonials and Usage]]
 
