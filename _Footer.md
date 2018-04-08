@@ -1,1 +1,1 @@
-Copyright (c) Marimer LLC
+Copyright Marimer LLC
