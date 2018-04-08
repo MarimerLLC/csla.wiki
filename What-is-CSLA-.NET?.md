@@ -20,4 +20,4 @@ And then, suppose you had a framework that helped you create those behavior-base
 1. Persistence-enabled, whether the data access layer is local on the client device, or remote on an app server via http, WCF, or any other network technology - again, differences are abstracted so devs can focus on business issues, not low-level "plumbing code"
 1. Totally neutral in terms of data access technology: devs can use ADO.NET, Entity Framework, Dapper, or any other technology that's appropriate to access SQL Server, Oracle, your legacy AS/400, Excel files, web services, or combinations of all these and more
 
-This is CSLA .NET.
+This is CSLA .NET: the framework that brings business logic to the same level as the UI and data access.
