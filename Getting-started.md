@@ -22,4 +22,3 @@ Other resources
 * [CSLA forum](https://github.com/marimerllc/cslaforum)
 * [[Books and Videos]]
 * [[Reference]]
-* [[Home]]
